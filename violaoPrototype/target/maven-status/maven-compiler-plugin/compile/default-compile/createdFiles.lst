@@ -1,0 +1,6 @@
+factory\FabricaViolao.class
+shallow\ViolaoShallow.class
+prototype\ViolaoPrototype.class
+deep\ViolaoDeep.class
+main\Main.class
+prototype\Violao.class
